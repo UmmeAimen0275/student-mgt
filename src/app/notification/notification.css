@@ -1,0 +1,44 @@
+.notification{
+
+    position: fixed;
+
+    top: 20px;
+
+    right: 20px;
+
+    background: #22c55e;
+
+    color: white;
+
+    padding: 15px 25px;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.3);
+
+    z-index: 9999;
+
+    animation: slideIn .3s ease;
+}
+
+@keyframes slideIn{
+
+from{
+
+    transform: translateX(100px);
+    opacity:0;
+
+}
+
+to{
+
+    transform: translateX(0);
+    opacity:1;
+
+}
+
+}

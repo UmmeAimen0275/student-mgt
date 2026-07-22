@@ -1,0 +1,27 @@
+
+<div class="search-container">
+<h2>Search Student by Name</h2>
+   <input
+type="text"
+placeholder="Search by name"
+[ngModel]="searchText()"
+(ngModelChange)="searchText.set($event)">
+
+
+@for(student of filteredStudents(); track student.id){
+
+<div class="student-card">
+
+<h3>{{student.name}}</h3>
+
+<p>Age : {{student.age}}</p>
+
+<p>Department : {{student.department}}</p>
+
+<p>Semester : {{student.semester}}</p>
+
+</div>
+
+}
+
+</div>

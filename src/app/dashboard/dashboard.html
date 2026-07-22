@@ -1,0 +1,31 @@
+<h1>Student Management Dashboard</h1>
+
+<h3>Welcome to Student Management System</h3>
+
+<div class="cards">
+
+    <div class="card">
+
+        <h2>{{ stdService.students().length }}</h2>
+
+        <p>Total Students</p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>{{ stdService.getDepartmentCount() }}</h2>
+
+        <p>Departments</p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>{{ stdService.getHighestSemester() }}</h2>
+
+        <p>Highest Semester</p>
+
+    </div>
+
+</div>

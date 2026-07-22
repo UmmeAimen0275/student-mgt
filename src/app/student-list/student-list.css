@@ -1,0 +1,67 @@
+.student-list-container{
+    padding:30px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e3a8a;
+}
+
+.student-card{
+    background:white;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    padding:20px;
+    margin-bottom:20px;
+    transition:.3s;
+    border-left:6px solid #2563eb;
+}
+
+.student-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.student-card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.student-card p{
+    margin:8px 0;
+    font-size:16px;
+    color:#444;
+}
+
+.student-card strong{
+    color:#111827;
+}
+
+.delete-btn{
+
+    margin-top:15px;
+
+    width:100%;
+
+    padding:10px;
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.delete-btn:hover{
+
+    background:#b91c1c;
+
+}

@@ -1,0 +1,33 @@
+<div class="student-list-container">
+
+<h2>Student List</h2>
+
+@for(student of stdList.students(); track student.id){
+
+<div class="student-card">
+
+<h3>👨 {{student.name}}</h3>
+
+<p><strong>Age:</strong> {{student.age}}</p>
+
+<p><strong>Department:</strong> {{student.department}}</p>
+
+<p><strong>Semester:</strong> {{student.semester}}</p>
+
+<p><strong>Email:</strong> {{student.email}}</p>
+
+<p><strong>Phone:</strong> {{student.phone}}</p>
+
+</div>
+
+<button
+    class="delete-btn"
+    (click)="deleteStudent(student.id)">
+    Delete
+</button>
+
+}
+
+
+
+</div>
