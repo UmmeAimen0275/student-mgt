@@ -1,18 +1,19 @@
-/* Whole page */
+/* Form Container */
 
 .form-container{
 
-    width:800px;
+    width:100%;
+    max-width:700px;
 
-    margin:50px auto;
+    margin:30px auto;
 
-    background:white;
+    background:#ffffff;
 
     padding:30px;
 
-    border-radius:12px;
+    border-radius:15px;
 
-    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
 
 }
 
@@ -22,19 +23,15 @@
 
     text-align:center;
 
-    margin-bottom:30px;
+    color:#1565c0;
 
-    color:#1e3a8a;
+    margin-bottom:30px;
 
 }
 
-/* Every label + input */
+/* Form Group */
 
 .form-group{
-
-    display:flex;
-
-    flex-direction:column;
 
     margin-bottom:20px;
 
@@ -44,29 +41,35 @@
 
 .form-group label{
 
-    font-size:16px;
-
-    font-weight:bold;
+    display:block;
 
     margin-bottom:8px;
 
+    font-weight:600;
+
+    color:#333;
+
 }
 
-/* Input fields */
+/* Inputs */
 
 .form-group input{
 
-    padding:12px;
+    width:100%;
 
-    border:1px solid #ccc;
+    padding:12px 15px;
+
+    border:2px solid #dcdcdc;
 
     border-radius:8px;
 
     font-size:16px;
 
+    transition:.3s;
+
     outline:none;
 
-    transition:.3s;
+    box-sizing:border-box;
 
 }
 
@@ -74,9 +77,45 @@
 
 .form-group input:focus{
 
-    border-color:#2563eb;
+    border-color:#1565c0;
 
-    box-shadow:0 0 8px rgba(37,99,235,.3);
+    box-shadow:0 0 8px rgba(21,101,192,.2);
+
+}
+
+/* Invalid Field */
+
+input.ng-invalid.ng-touched{
+
+    border:2px solid #ef4444;
+
+    background:#fff5f5;
+
+}
+
+/* Valid Field */
+
+input.ng-valid.ng-touched{
+
+    border:2px solid #22c55e;
+
+    background:#f0fff4;
+
+}
+
+/* Error Message */
+
+.error{
+
+    display:block;
+
+    margin-top:6px;
+
+    color:#ef4444;
+
+    font-size:13px;
+
+    font-weight:500;
 
 }
 
@@ -86,9 +125,11 @@ button{
 
     width:100%;
 
-    padding:12px;
+    margin-top:15px;
 
-    background:#2563eb;
+    padding:14px;
+
+    background:#1565c0;
 
     color:white;
 
@@ -106,10 +147,38 @@ button{
 
 }
 
-/* Hover */
+/* Button Hover */
 
-button:hover{
+button:hover:not(:disabled){
 
-    background:#1d4ed8;
+    background:#0d47a1;
+
+    transform:translateY(-2px);
+
+}
+
+/* Disabled Button */
+
+button:disabled{
+
+    background:#bdbdbd;
+
+    cursor:not-allowed;
+
+    opacity:.8;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.form-container{
+
+    width:95%;
+
+    padding:20px;
+
+}
 
 }
