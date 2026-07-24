@@ -1,21 +1,26 @@
 /* Form Container */
 
-.form-container{
+
+
+    .form-container{
 
     width:100%;
-    max-width:700px;
 
-    margin:30px auto;
+    max-width:520px;
 
-    background:#ffffff;
+    margin:auto;
 
-    padding:30px;
+    background:none;
 
-    border-radius:15px;
+    padding:0;
 
-    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    border-radius:0;
+
+    box-shadow:none;
 
 }
+
+
 
 /* Heading */
 

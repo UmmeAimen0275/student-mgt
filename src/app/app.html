@@ -4,14 +4,19 @@
 
 <div class="main">
 
-    <app-sidebar></app-sidebar>
+    <app-sidebar
+        (addStudentClicked)="openDialog()">
+    </app-sidebar>
 
     <main class="content">
-
         <router-outlet></router-outlet>
-
     </main>
 
 </div>
 
 <app-footer></app-footer>
+
+<app-student-dialog
+    [isOpen]="showDialog"
+    (close)="closeDialog()">
+</app-student-dialog>

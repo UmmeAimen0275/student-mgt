@@ -1,0 +1,34 @@
+@if(isOpen){
+
+<div class="overlay">
+
+    <div class="dialog">
+
+        <!-- Header -->
+        <div class="dialog-header">
+
+            <h2>Add New Student</h2>
+
+            <button
+                type="button"
+                class="close-btn"
+                (click)="closeDialog()">
+                ✕
+            </button>
+
+        </div>
+
+        <!-- Body -->
+        <div class="form-body">
+
+            <app-add-student
+    (studentAdded)="closeDialog()">
+</app-add-student>
+
+        </div>
+
+    </div>
+
+</div>
+
+}
